@@ -31,7 +31,7 @@ Systems engineering, static binary recompilation, Nintendo Wii U ports & toolcha
 ### Native macOS Applications (Apple Silicon)
 | Project | Stack | Summary |
 |---|---|---|
-| [**Kraken**](https://github.com/Nikita56792/kraken) | Rust · Swift · C (`kext`) | Transparent background file compression and deduplication for macOS (`FastCDC + LZ4/Zstd + BLAKE3`): Finder virtual volume (`NFSv3` + Fast Unpack), APFS Fast Compress, and optional native `KrakenFS.kext` (6.4–6.7 GB/s cold read on M4 Max). |
+| [**Kraken**](https://github.com/Nikita56792/kraken) | Rust · C (BSD kext) · Open Core | Transparent compressed & deduplicated filesystem for Apple Silicon macOS (Open Core: `Apache-2.0` engine/CLI/NFS + 100% BSD `KrakenFS.kext` build 13 + zero-GPL `libjxl 0.13.0`; proprietary `Kraken.app` `.pkg` on Parhelio). 469 → 181 GB (2.60×), up to 9.7–14 GB/s reads. |
 | [**Epidaurus**](https://github.com/Nikita56792/epidaurus) | Rust · FFmpeg 9 · SwiftUI | Native media player for Apple Silicon with VideoToolbox 4K/8K HEVC/AV1, multithreaded `VVdeC` H.266/VVC, HDR10/Dolby Vision EDR output, object-based Dolby Atmos HRTF, and direct torrent streaming. |
 <!--
 | [**Fovea**](https://github.com/Nikita56792/fovea) | Swift 6 · Core ML · Metal | Native 3D eye tracking for macOS (Apple Silicon): 60–120 Hz ProMotion, head-pose invariance, eyelid gestures, and music control via ANE + Metal GPU. |
