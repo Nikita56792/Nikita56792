@@ -5,7 +5,7 @@ Systems engineering, static binary recompilation, Nintendo Wii U ports & toolcha
 **Website:** [global.parhelio.ru](https://global.parhelio.ru) (Global) · [parhelio.ru](https://parhelio.ru) (RU/CIS)  
 <!-- **AsiWin Portal:** [asiwin.parhelio.ru](https://asiwin.parhelio.ru) -->
 **Documentation:** [EN Docs](https://parhelio.ru/docs/en/) · [RU Документация](https://parhelio.ru/docs/)  
-**Launcher:** [Parhelio Launcher 1.2.4](https://global.parhelio.ru/#launcher) ([RU](https://parhelio.ru/#launcher)) · [Source (`land`)](https://github.com/Nikita56792/land)  
+**Launcher:** [Parhelio Launcher 1.5.0](https://global.parhelio.ru/#launcher) ([RU](https://parhelio.ru/#launcher)) · [GitHub (`parhelio-launcher`)](https://github.com/Nikita56792/parhelio-launcher) · [Standalone Builders (`parhelio-builders`)](https://github.com/Nikita56792/parhelio-builders)  
 **Support:** [Boosty](https://boosty.to/parhelios/donate) · [ЮMoney](https://yoomoney.ru/to/4100119696403242) · **Contact:** `help@parhelio.ru`
 
 ---
@@ -41,14 +41,16 @@ Systems engineering, static binary recompilation, Nintendo Wii U ports & toolcha
 ### Platform, Launcher & Documentation
 | Project | Stack | Summary |
 |---|---|---|
-| [**Parhelio Platform (`land`)**](https://github.com/Nikita56792/land) | React · Docusaurus · Tauri · Rust | Official website ([global.parhelio.ru](https://global.parhelio.ru) / [parhelio.ru](https://parhelio.ru)), bilingual technical wiki, and cross-platform **Parhelio Launcher 1.2.4** for Wii U installations and updates. |
+| [**Parhelio Launcher (`parhelio-launcher`)**](https://github.com/Nikita56792/parhelio-launcher) | Rust · Tauri v2 · React | Cross-platform **Parhelio Launcher 1.5.0** — BYOA-only Wii U builder & SD card installer (macOS, Windows, Linux) for Parhelio ports built locally from your own legal game copies. |
+| [**Parhelio Builders (`parhelio-builders`)**](https://github.com/Nikita56792/parhelio-builders) | Rust · GUI & CLI | Standalone BYOA Wii U builders (GUI & CLI) for *Animal Crossing: New Horizons*, *Minecraft DualScreen*, *Buckshot Roulette*, and *Slime Rancher* — zero copyrighted assets included. |
+| [**Parhelio Platform (`land`)**](https://github.com/Nikita56792/land) | React · Docusaurus · Tauri · Rust | Official website ([global.parhelio.ru](https://global.parhelio.ru) / [parhelio.ru](https://parhelio.ru)), bilingual technical wiki, and documentation portal for **Parhelio Launcher 1.5.0** (BYOA-only Wii U builder & SD installer). |
 
 ---
 
 ## Materials & Technical Write-Ups
 
 - [Parhelio Technical Wiki (EN)](https://parhelio.ru/docs/en/) / [Техническая документация (RU)](https://parhelio.ru/docs/)
-- [Parhelio Launcher 1.2.4 (Global)](https://global.parhelio.ru/#launcher) / [Parhelio Launcher 1.2.4 (RU/CIS)](https://parhelio.ru/#launcher)
+- [Parhelio Launcher 1.5.0 (Global)](https://global.parhelio.ru/#launcher) / [Parhelio Launcher 1.5.0 (RU/CIS)](https://parhelio.ru/#launcher) · [GitHub (`parhelio-launcher`)](https://github.com/Nikita56792/parhelio-launcher) · [Standalone Builders (`parhelio-builders`)](https://github.com/Nikita56792/parhelio-builders)
 - [Creation History, Benchmarks & AI-Assisted Engineering Methodology](https://parhelio.ru/docs/en/history/creation-and-ai/)
 - [Release Journal & Hardware Benchmarks](https://global.parhelio.ru/#updates)
 - [Mirrors & Deployment Architecture](https://parhelio.ru/docs/en/infrastructure/mirrors-and-deploy/)
